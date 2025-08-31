@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio van een journalist met artikelen, multimedia en contactinformatie.">
+  <title>Portfolio Journalist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+    h1, h2, h3 { font-family: 'Lora', serif; }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 1s ease, transform 1s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .parallax {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <!-- Header -->
+  <header class="bg-[#1B2A41] text-white p-6 sticky top-0 z-50">
+    <nav class="max-w-5xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Journalist Naam</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-green-300">Home</a></li>
+        <li><a href="#articles" class="hover:text-green-300">Artikelen</a></li>
+        <li><a href="#multimedia" class="hover:text-green-300">Multimedia</a></li>
+        <li><a href="#contact" class="hover:text-green-300">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="max-w-5xl mx-auto py-20 px-6 text-center fade-in">
+    <img src="https://via.placeholder.com/150" alt="Profielfoto" class="mx-auto rounded-full shadow-lg mb-6">
+    <h2 class="text-3xl font-bold mb-4">Welkom op mijn portfolio</h2>
+    <p class="text-lg text-gray-700">Ik ben een gepassioneerde journalist die verhalen vertelt met impact. Hier vind je een selectie van mijn werk, artikelen en multimedia-projecten.</p>
+  </section>
+
+  <!-- Gradient overgang -->
+  <div class="h-16 bg-gradient-to-b from-white to-[#f9fafb]"></div>
+
+  <!-- Artikelen -->
+  <section id="articles" class="bg-[#f9fafb] py-20 px-6 fade-in">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8 text-center">Artikelen</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="bg-white shadow rounded-lg p-6 hover:shadow-lg transition">
+          <h3 class="font-bold text-xl mb-2">Titel Artikel 1</h3>
+          <p class="text-gray-600 mb-4">Een korte beschrijving van dit artikel. Het gaat over actuele thema’s en diepgaande analyses.</p>
+          <a href="#" class="text-blue-700 hover:underline">Lees meer →</a>
+        </article>
+        <article class="bg-white shadow rounded-lg p-6 hover:shadow-lg transition">
+          <h3 class="font-bold text-xl mb-2">Titel Artikel 2</h3>
+          <p class="text-gray-600 mb-4">Een korte beschrijving van dit artikel. Het gaat over maatschappelijke ontwikkelingen.</p>
+          <a href="#" class="text-blue-700 hover:underline">Lees meer →</a>
+        </article>
+        <article class="bg-white shadow rounded-lg p-6 hover:shadow-lg transition">
+          <h3 class="font-bold text-xl mb-2">Titel Artikel 3</h3>
+          <p class="text-gray-600 mb-4">Een korte beschrijving van dit artikel. Focus op persoonlijke verhalen en interviews.</p>
+          <a href="#" class="text-blue-700 hover:underline">Lees meer →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parallax achtergrond -->
+  <div class="parallax h-64" style="background-image: url('https://via.placeholder.com/1600x900/1B2A41/FFFFFF');"></div>
+
+  <!-- Multimedia -->
+  <section id="multimedia" class="py-20 px-6 fade-in">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8 text-center">Multimedia</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-gray-100 rounded-lg overflow-hidden shadow">
+          <img src="https://via.placeholder.com/500x300" alt="Foto 1" class="w-full">
+          <div class="p-4">
+            <p class="text-gray-700">Een beeldreportage over een actuele gebeurtenis.</p>
+          </div>
+        </div>
+        <div class="bg-gray-100 rounded-lg overflow-hidden shadow">
+          <video controls class="w-full">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Je browser ondersteunt dit videoformaat niet.
+          </video>
+          <div class="p-4">
+            <p class="text-gray-700">Een korte documentaire over maatschappelijke thema’s.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gradient overgang -->
+  <div class="h-16 bg-gradient-to-b from-[#f9fafb] to-[#1B2A41]"></div>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-[#1B2A41] text-white py-20 px-6 fade-in">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-6">Contact</h2>
+      <p class="mb-6">Neem gerust contact met mij op voor samenwerkingen, interviews of vragen.</p>
+      <div class="space-y-4">
+        <p>Email: <a href="mailto:journalist@email.com" class="underline hover:text-green-300">journalist@email.com</a></p>
+        <p>LinkedIn: <a href="#" class="underline hover:text-green-300">linkedin.com/in/journalist</a></p>
+        <p>Twitter: <a href="#" class="underline hover:text-green-300">@journalist</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#14202E] text-gray-300 text-center py-4">
+    <p>© 2025 Journalist Naam. Alle rechten voorbehouden.</p>
+  </footer>
+
+  <script>
+    // Animatie: secties fade-in bij scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.fade-in').forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
